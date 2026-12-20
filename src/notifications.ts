@@ -15,6 +15,8 @@ export const BACKGROUND_TASK = 'DAILY_TRACKER_NOTIFICATION_ACTION';
 Notifications.setNotificationHandler({
   handleNotification: async () => ({
     shouldShowAlert: true,
+    shouldShowBanner: true,
+    shouldShowList: true,
     shouldPlaySound: true,
     shouldSetBadge: false,
   }),
