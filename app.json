@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Daily Tracker",
+    "slug": "daily-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.forgetoneforever.dailytracker",
+      "permissions": [
+        "RECEIVE_BOOT_COMPLETED",
+        "SCHEDULE_EXACT_ALARM",
+        "POST_NOTIFICATIONS",
+        "VIBRATE"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#090B0C"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.forgetoneforever.dailytracker",
+      "supportsTablet": true
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "defaultChannel": "tasks",
+          "enableBackgroundRemoteNotifications": false
+        }
+      ],
+      "expo-sqlite"
+    ]
+  }
+}
